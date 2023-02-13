@@ -4,7 +4,9 @@ Welcome to the FluoGAN wiki ! It aims to help the users tuning the parameters si
 
 1. Setup dependent : 
 * PSF width (defined by the numerical aperture `NA`, `wavelength`, pixel size `px` or directly given full width half maximum `FWHM`)
-
+* gain factor `alpha` which is usually automatically estimated. 
+2. Sample dependent : 
+* regularization parameters `g_x_l1` and `g_b_grad`. 
 
 ## First step : without discriminator
 
